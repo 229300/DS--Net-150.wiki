@@ -1,0 +1,1 @@
+In this journal I observed ARPs being broadcasted in wireshark.  Looked out for requests and replies and learned how to dump the arp cache which is the command: arp -d.  But in order to dump the cache I had to be in administrator mode in command prompt.  I also drew a picture describing the flow of ARP from a mini network.
