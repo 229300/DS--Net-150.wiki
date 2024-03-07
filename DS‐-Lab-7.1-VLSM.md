@@ -1,0 +1,4 @@
+## Tech Journal-
+
+Accounting First to Sales First wasn’t successful and HR Last to Accounting Last wasn’t either because I couldn’t figure out how to get the third switch (Accounting) to connect to the router.  This lab was similar to 6.2 in the way we are connecting multiple switches to a router and then connecting the routers via RIP with the Serial DCE cable.  What tripped me up was getting the last router connected to the North American Divisions, I couldn’t figure it out.  What also tripped me up was while inputting the default gateways for Serial 0/1/0 which was 172.16.12.113 for North America Divisions and 172.16.12.114 for Mumbai Divisions.  I was originally using the incorrect subnet mask that wasn’t allowing me to properly connect the routers.  The subnet mask I then found out was correct was the mask for the whole network.  The network IP was 172.16.0.0.  Meaning the subnet mask I needed to use was 255.255.248.0.
+
