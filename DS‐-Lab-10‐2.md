@@ -1,0 +1,3 @@
+## Tech Journal: 
+
+I didn’t have time in class to add all of my work in a text doc in Packet Tracer itself, so I’m just doing it like a normal tech journal.  In this lab, I had to ask a couple of questions.  When the instructions said to configure **Router 0** and **Router 1** on a static route, I originally thought I was just connecting those two using Static route, not the entire network.  So to setup up Router 0 I had to IP route all the available IPs and Gateways to the right of it.  For Router 1 I did the same but also for Router 0 behind it.  For **Router 2** and **Router 3** using RIPv2 to set them up wasn’t difficult.  For safe measure, I also did the other Routers as well.  
