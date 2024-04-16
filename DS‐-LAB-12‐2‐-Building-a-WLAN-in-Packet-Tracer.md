@@ -1,0 +1,3 @@
+Tech Journal:
+
+The goal of this lab was to configure a wireless access point on a LAN.  This was the first time we ever did something like this.  We connected laptops to a wireless router via DHCP.  Looking at the table a couple of things confused me.  The first true steps are assigning the wired router IP addresses and subnet masks.  On **FastEthernet 0/0**  I use the IP address **192.168.30.1** with a subnet mask of **255.255.255.0**.  **FastEthernet 0/1** uses **192.168.1.1** with **the same subnet mask**.  I don’t do anything to **Laptops 1, 2, or 3**.  Next I go into the wireless router and configure it using an IP address of **192.168.1.100** with **the same subnet mask**.  This means the gateway IP is **192.168.1.1**, this is all in the **Internet** tab.  
