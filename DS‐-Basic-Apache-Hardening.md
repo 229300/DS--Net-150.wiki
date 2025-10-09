@@ -74,7 +74,7 @@ Go to $Web_Server/conf directory
 Open httpd.conf using vi
 * vi /etc/httpd/conf/httpd.conf
 
-Search for the web root Directory (/var/www/html) and change Options directive to None 
+**Search for the web root Directory (/var/www/html) and change Options directive to None** 
 * Should look like: 
 <img width="764" height="796" alt="image" src="https://github.com/user-attachments/assets/1f8db157-80a5-4aa4-921c-a73d5ef02f4b" />
 
