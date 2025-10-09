@@ -58,14 +58,14 @@ Text File Version
 * echo "This is the hello file" | sudo tee hello
 
 
-### Restart Apache
-* sudo systemctl restart httpd
-* sudo systemctl status httpd
-
 ### Comment out the ENTIRE Virtual Hosts we made
 ##### (Should only be necessary if vhosts are present)
 * sudo vi /etc/httpd/conf.d/scott.com.conf
 * sudo vi /etc/httpd/conf.d/daniel.com.conf
+
+### Restart Apache
+* sudo systemctl restart httpd
+* sudo systemctl status httpd
 
 ### Access Apache
 <img width="536" height="279" alt="image" src="https://github.com/user-attachments/assets/8eb146e8-d396-46a5-aecb-06306c893762" />
