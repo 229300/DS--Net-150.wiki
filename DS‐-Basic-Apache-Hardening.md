@@ -8,12 +8,17 @@
 Should look like:
 
 ### Implementation (On Rocky Linux)
+Go to $Web_Server/conf directory
+
 * ls /etc/httpd/conf/httpd.conf
 * vi /etc/httpd/conf/httpd.conf
 
 ### Add the following directive and save the httpd.conf
 * ServerTokens Prod
 * ServerSignature Off
+
+Should look like:
+<img width="636" height="503" alt="image" src="https://github.com/user-attachments/assets/b416ec4c-36fa-46f3-bd51-482a9791c10f" />
 
 ### Restart Apache
 * sudo systemctl restart httpd
@@ -107,3 +112,22 @@ Should look like:
 ##### If that works - you can now see that even javascript can be injected in the TRACE request response which could be used to access headers meant for one site (such as authentication tokens) and send them to another.  Known as Cross-Site Tracing (XST)
 <img width="378" height="377" alt="image" src="https://github.com/user-attachments/assets/a5577fd7-4d73-4249-9a5b-0d9f0cf6fc70" />
 
+### Disable Trace
+Go to $Web_Server/conf directory
+* vi /etc/httpd/conf/httpd.conf
+
+**Add the following directive and save the httpd.conf**
+* TraceEnable off
+
+Should look like:
+<img width="665" height="526" alt="image" src="https://github.com/user-attachments/assets/47cf3038-b213-46c6-9e9d-4431f0fe96da" />
+
+### Restart Apache
+* sudo systemctl restart httpd
+* sudo systemctl status httpd
+
+### Verification:
+* Telnet to the web server
+
+Should look like: 
+<img width="616" height="375" alt="image" src="https://github.com/user-attachments/assets/63bd482b-286d-4177-98df-402b50c00992" />
