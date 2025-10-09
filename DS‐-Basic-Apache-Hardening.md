@@ -1,9 +1,8 @@
-* Open a new tab in Chrome
+* Open my **scott.com or daniel.com** tab in Chrome
 * Hit F12 to open developer mode
 * Browse to your web server
-* In Developer Window-Click Network Tab - Click on your site
-* In the Response Header - you should see the Apache Version
-* Document for submission the version you are running
+* In Developer Window-Click **Network** Tab - **Click on your site**
+* In the Response Header - you should see the **Apache Version**
 
 Should look like:
 <img width="785" height="588" alt="image" src="https://github.com/user-attachments/assets/b460cd35-7f29-4ff4-8a17-1d879771c3f0" />
