@@ -94,3 +94,16 @@ You should still be able to see your files:
 
 <img width="467" height="151" alt="image" src="https://github.com/user-attachments/assets/9a50a617-a574-4fc9-843c-b98a54c59d47" />
 
+### Disable Trace HTTP Request
+##### By default, the Trace method is enabled in Apache web server. The TRACE method will echo back whatever is in the Request.  It was originally used to troubleshoot to make sure the server was receiving properly formatted headers from the client.  Having this enabled can allow Cross Site Tracing attacks and potentially allowing a hacker to steal cookie information. Let’s see how it looks in the default configuration.
+
+* (On Apache) sudo yum install -y telnet
+* Open a telnet session to Apache on itself
+
+Should look like: 
+<img width="417" height="418" alt="image" src="https://github.com/user-attachments/assets/93cac06f-f215-4b21-b863-dcabcf5f7226" />
+
+### Now include a script in that request:
+##### If that works - you can now see that even javascript can be injected in the TRACE request response which could be used to access headers meant for one site (such as authentication tokens) and send them to another.  Known as Cross-Site Tracing (XST)
+<img width="378" height="377" alt="image" src="https://github.com/user-attachments/assets/a5577fd7-4d73-4249-9a5b-0d9f0cf6fc70" />
+
