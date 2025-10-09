@@ -41,9 +41,16 @@ Make a simple text file called "hi" that has a message in it
 * cd /var/www/html/test
 * vi hi.html
 
+Text File Version
+* echo "This is the hi file" | sudo tee hi
+
 Make a simple text file called "hello" that has a message in it
 * cd /var/www/html/test
 * vi hello.html
+
+Text File Version
+* echo "This is the hello file" | sudo tee hello
+
 
 ### Restart Apache
 * sudo systemctl restart httpd
@@ -57,5 +64,25 @@ Make a simple text file called "hello" that has a message in it
 ### Access Apache
 <img width="536" height="279" alt="image" src="https://github.com/user-attachments/assets/8eb146e8-d396-46a5-aecb-06306c893762" />
 
+Should look like:
+<img width="465" height="357" alt="image" src="https://github.com/user-attachments/assets/8d6d8825-e966-4d02-ae58-021f5a5d6519" />
 
+### Restrict Directory Browsing
+Go to $Web_Server/conf directory
+* ls /etc/httpd/conf/httpd.conf
+
+Open httpd.conf using vi
+* vi /etc/httpd/conf/httpd.conf
+
+Search for the web root Directory (/var/www/html) and change Options directive to None 
+* Should look like: 
+<img width="764" height="796" alt="image" src="https://github.com/user-attachments/assets/1f8db157-80a5-4aa4-921c-a73d5ef02f4b" />
+
+### Restart Apache
+* sudo systemctl restart httpd
+* sudo systemctl status httpd
+
+### Verification:
+
+Now, let’s try to access Apache by http://**10.0.17.151**/test
 
