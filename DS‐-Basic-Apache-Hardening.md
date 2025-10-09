@@ -82,7 +82,15 @@ Search for the web root Directory (/var/www/html) and change Options directive t
 * sudo systemctl restart httpd
 * sudo systemctl status httpd
 
-### Verification:
+### Verification of 403 Forbidden:
 
-Now, let’s try to access Apache by http://**10.0.17.151**/test
+* Now, let’s try to access Apache by http://**10.0.17.151**/test
+<img width="465" height="258" alt="image" src="https://github.com/user-attachments/assets/5dd8c2f9-86e8-4972-8a15-3d207d7f6175" />
+
+* Now go to http://10.0.17.151/test/hi or http://10.0.17.151/test/hello
+
+You should still be able to see your files:
+<img width="462" height="148" alt="image" src="https://github.com/user-attachments/assets/a6da1dcd-75d5-49c8-a58f-158672e05b7d" />
+
+<img width="467" height="151" alt="image" src="https://github.com/user-attachments/assets/9a50a617-a574-4fc9-843c-b98a54c59d47" />
 
