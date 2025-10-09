@@ -6,6 +6,8 @@
 * Document for submission the version you are running
 
 Should look like:
+<img width="785" height="588" alt="image" src="https://github.com/user-attachments/assets/b460cd35-7f29-4ff4-8a17-1d879771c3f0" />
+
 
 ### Implementation (On Rocky Linux)
 Go to $Web_Server/conf directory
